@@ -6,7 +6,7 @@
 FROM python:3.12-slim AS builder
 
 # Install uv from the official distroless image (pinned version)
-COPY --from=ghcr.io/astral-sh/uv:0.11.7 /uv /uvx /bin/
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /uvx /bin/
 
 # Container build defaults recommended for uv in Docker
 ENV UV_NO_DEV=1 \
