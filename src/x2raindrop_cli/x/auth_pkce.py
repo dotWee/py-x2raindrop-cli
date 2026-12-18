@@ -348,6 +348,13 @@ class CallbackHandler(http.server.BaseHTTPRequestHandler):
     state: str | None = None
     error: str | None = None
 
+    @classmethod
+    def reset(cls) -> None:
+        """Clear callback results from a previous authorization attempt."""
+        cls.auth_code = None
+        cls.state = None
+        cls.error = None
+
     def do_GET(self) -> None:
         """Handle GET request (OAuth2 callback)."""
         parsed = urllib.parse.urlparse(self.path)
@@ -466,9 +473,7 @@ class PKCEAuthFlow:
             RuntimeError: If authorization fails.
         """
         # Reset callback handler state
-        CallbackHandler.auth_code = None
-        CallbackHandler.state = None
-        CallbackHandler.error = None
+        CallbackHandler.reset()
 
         # Generate PKCE codes and state
         pkce = generate_pkce_codes()
