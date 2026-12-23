@@ -854,14 +854,14 @@ dev = [
 
 [[package]]
 name = "xdk"
-version = "0.17.0"
+version = "0.18.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
     { name = "requests" },
     { name = "requests-oauthlib" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9b/06/4c1be0af599a761f3983979cbc1cba38718d340ea468845288e651e58848/xdk-0.17.0.tar.gz", hash = "sha256:d6965b23e9c9c94426f28e0731f2cb523113cd6b7c4acae1e28a197a3f9f1121", size = 692054, upload-time = "2026-12-17T22:22:24.48Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ff/1c/60ae5156515d3c27cfcd801ebb8f61a5647410de176e5942d2291dee716c/xdk-0.18.1.tar.gz", hash = "sha256:d95f5287cba80868402d37651a675de5aadbc76a92e1b8fe86b76c15d1127561", size = 691116, upload-time = "2026-12-18T20:22:53.284Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d7/b5/dd3ddacb09f8ecaaf4d3daab119b711a65eaf9a2fa09ae56d2534f925836/xdk-0.17.0-py3-none-any.whl", hash = "sha256:8693b7157ce1cd710e3db96ace423c5a10ec5699a26fd238de334980980eacfb", size = 299601, upload-time = "2026-12-17T22:22:22.897Z" },
+    { url = "https://files.pythonhosted.org/packages/43/d1/766de36c01577bc7e0f68894d04b09a0d3467144239086500136ff58422f/xdk-0.18.1-py3-none-any.whl", hash = "sha256:dba4d6dcecb4a703ae3b0bcbaaf8ca3305ede0bf9322afb7b2fb5ca4e071c906", size = 298167, upload-time = "2026-12-18T20:22:51.775Z" },
 ]
